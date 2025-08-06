@@ -1,0 +1,49 @@
+[2025-08-07T03:44:48.163164400] Folders selected for scanning:
+[2025-08-07T03:44:48.166404600] → C:\Users\AKSHAYA\Downloads\test_file_sets
+[2025-08-07T03:44:48.194463500] 🔍 Starting duplicate scan...
+[2025-08-07T03:44:48.222638600] ✅ Duplicate group found (2 files):
+[2025-08-07T03:44:48.222638600]     → C:\Users\AKSHAYA\Downloads\test_file_sets\with_duplicates\file1.txt
+[2025-08-07T03:44:48.223639200]     → C:\Users\AKSHAYA\Downloads\test_file_sets\with_duplicates\file2.txt
+[2025-08-07T03:44:48.223639200] 🗂️ Total duplicate groups found: 1
+[2025-08-07T03:44:48.225003500] Displayed duplicate groups on UI.
+[2025-08-07T04:03:08.123089900] Folders selected for scanning:
+[2025-08-07T04:03:08.124588200] → C:\Users\AKSHAYA\Downloads\test_file_sets
+[2025-08-07T04:03:08.129599300] 🔍 Starting duplicate scan...
+[2025-08-07T04:03:08.168795] ✅ Duplicate group found (2 files):
+[2025-08-07T04:03:08.169791200]     → C:\Users\AKSHAYA\Downloads\test_file_sets\with_duplicates\file1.txt
+[2025-08-07T04:03:08.169791200]     → C:\Users\AKSHAYA\Downloads\test_file_sets\with_duplicates\file2.txt
+[2025-08-07T04:03:08.170803500] 🗂️ Total duplicate groups found: 1
+[2025-08-07T04:03:08.170803500] Displayed duplicate groups on UI.
+[2025-08-07T04:03:25.384495100] Deleted: C:\Users\AKSHAYA\Downloads\test_file_sets\with_duplicates\file2.txt
+[2025-08-07T04:03:50.554314300] Deleted: C:\Users\AKSHAYA\Downloads\test_file_sets\with_duplicates\file1.txt
+[2025-08-07T04:14:40.093688200] Folders selected for scanning:
+[2025-08-07T04:14:40.096688800] → C:\Users\AKSHAYA\Downloads\test_file_sets
+[2025-08-07T04:14:40.101746100] 🔍 Starting duplicate scan...
+[2025-08-07T04:14:40.137767600] ✅ No duplicates found.
+[2025-08-07T04:14:42.326964400] No duplicate files found.
+[2025-08-07T04:15:04.294542300] Folders selected for scanning:
+[2025-08-07T04:15:04.295545100] → C:\Users\AKSHAYA\Downloads\xyz
+[2025-08-07T04:15:04.306949] 🔍 Starting duplicate scan...
+[2025-08-07T04:15:04.310949600] ✅ No duplicates found.
+[2025-08-07T04:15:05.759260900] No duplicate files found.
+[2025-08-07T04:16:46.957938800] Folders selected for scanning:
+[2025-08-07T04:16:46.958938700] → C:\Users\AKSHAYA\Downloads\test_file_sets
+[2025-08-07T04:16:46.959938400] 🔍 Starting duplicate scan...
+[2025-08-07T04:16:46.993835400] ✅ No duplicates found.
+[2025-08-07T04:16:51.860608200] No duplicate files found.
+[2025-08-07T04:17:22.869930100] Folders selected for scanning:
+[2025-08-07T04:17:22.872928600] → C:\Users\AKSHAYA\Downloads\test_file_sets
+[2025-08-07T04:17:22.875929100] 🔍 Starting duplicate scan...
+[2025-08-07T04:17:22.913430600] ✅ No duplicates found.
+[2025-08-07T04:17:26.631874900] No duplicate files found.
+[2025-08-07T04:34:02.415501100] Folders selected for scanning:
+[2025-08-07T04:34:02.417500800] → C:\Users\AKSHAYA\Downloads\organized_test_files
+[2025-08-07T04:34:02.420502600] 🔍 Starting duplicate scan...
+[2025-08-07T04:34:02.446500900] ✅ Duplicate group found (2 files):
+[2025-08-07T04:34:02.447523]     → C:\Users\AKSHAYA\Downloads\organized_test_files\python\file1.py
+[2025-08-07T04:34:02.447523]     → C:\Users\AKSHAYA\Downloads\organized_test_files\python\file2.py
+[2025-08-07T04:34:02.447523] ✅ Duplicate group found (2 files):
+[2025-08-07T04:34:02.448505]     → C:\Users\AKSHAYA\Downloads\organized_test_files\text\file3.txt
+[2025-08-07T04:34:02.448505]     → C:\Users\AKSHAYA\Downloads\organized_test_files\text\file4.txt
+[2025-08-07T04:34:02.448505] 🗂️ Total duplicate groups found: 2
+[2025-08-07T04:34:02.449504400] Displayed duplicate groups on UI.

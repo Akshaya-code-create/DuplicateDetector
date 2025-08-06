@@ -1,0 +1,5 @@
+{
+  "Development": ["java", "python", "sdk", "eclipse"],
+  "Media": ["vlc", "player", "music"],
+  "Security": ["antivirus", "firewall", "kaspersky"]
+}
